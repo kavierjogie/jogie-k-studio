@@ -31,11 +31,11 @@ export const site = {
 
   // Cloudflare Turnstile SITE key (public). The SECRET key is a Worker secret.
   // Empty = Cloudflare's test key, which only works with the test secret.
-  turnstileSiteKey: "",
+  turnstileSiteKey: "0x4AAAAAAGZmEiFWZKY-kQVN",
 
   // Cloudflare Web Analytics token (public). Leave empty if you turned on
   // automatic setup in the Cloudflare dashboard, or don't want analytics.
-  cloudflareAnalyticsToken: "",
+  cloudflareAnalyticsToken: "fe304c7e35054da5a955d81c234658f9",
 
   // Starting prices per service. null = "Custom quote".
   // Example: startingFrom: "R6,500"
