@@ -13,7 +13,7 @@ const devSecrets = {
 
 export default defineConfig(({ mode }) => ({
   worker: defineWorker({
-    name: "jogiek-studio",
+    name: "www",
     entrypoint: "vinext/server/fetch-handler",
     compatibilityDate: "2026-11-30",
     compatibilityFlags: ["nodejs_compat"],

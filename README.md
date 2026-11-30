@@ -42,10 +42,10 @@ You can edit these files straight on GitHub: open the file → pencil icon → *
 
 1. Cloudflare dashboard → **Workers & Pages** → **Create** → **Import a repository** → connect GitHub → pick `jogiek-studio`.
 2. In the build settings:
-   - **Project / Worker name:** `jogiek-studio` (it must match `name` in `cloudflare.config.ts`)
+   - **Project / Worker name:** `www` (it must match `name` in `cloudflare.config.ts`)
    - **Build command:** leave **empty**
    - **Deploy command:** `npm run deploy`
-3. Click **Deploy**. You'll get an address like `jogiek-studio.<your-subdomain>.workers.dev`.
+3. Click **Deploy**. You'll get an address like `www.<your-subdomain>.workers.dev` (live: https://www.jogiek.workers.dev).
 
 The site works straight away. The form shows "isn't connected yet" and offers email instead until you finish step 4.
 
