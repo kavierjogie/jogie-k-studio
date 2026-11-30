@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 72" role="img" aria-label="Jogie.K Studio">
+  <rect width="360" height="72" fill="#080B12"/>
+  <g fill="none" stroke="#00E5FF" stroke-width="5" transform="translate(16 12)">
+    <path d="M3 3v42"/>
+    <path d="M3 24 26 3h19v30a12 12 0 0 1-12 12h-7L3 24"/>
+  </g>
+  <text x="80" y="46" font-family="Syne, 'Arial Black', sans-serif" font-weight="700" font-size="30" fill="#F0F6FC" letter-spacing="-0.5">Jogie<tspan fill="#00E5FF">.</tspan>K</text>
+  <text x="222" y="45" font-family="'Fira Code', monospace" font-size="13" fill="#8B9EB7" letter-spacing="4">STUDIO</text>
+</svg>
