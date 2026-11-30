@@ -16,10 +16,10 @@ export const site = {
 
   contact: {
     // Shown on the site and used for the "Email" buttons.
-    email: "kavier.jogie@gmail.com",
+    email: "jogiekstudio@gmail.com",
     // International format, digits only, no "+" or spaces, e.g. "27821234567".
     // Leave empty to hide every WhatsApp button.
-    whatsapp: "",
+    whatsapp: "27633787426",
     whatsappMessage: "Hi Jogie.K Studio, I'd like to chat about a project.",
   },
 
